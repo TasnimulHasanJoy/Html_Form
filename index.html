@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+<body>
+
+    <form action="#" method="get">
+
+        <fieldset>
+            <legend>Contact information:</legend>
+
+            <table>
+                <tr>
+                    <td>
+                        <label for="fname">First name:</label>
+                        <input type="text" id="fname" name="fname" placeholder="First name">
+                    </td>
+                    <td rowspan="4">
+                        Preferred contact method:<br>
+                        <input type="checkbox" id="contact-email" name="contact_method" value="Email">
+                        <label for="contact-email">Email</label><br>
+                        <input type="checkbox" id="contact-telephone" name="contact_method" value="Telephone">
+                        <label for="contact-telephone">Telephone</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="lname">Last name:</label>
+                        <input type="text" id="lname" name="lname" placeholder="Last name">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Email">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="telephone">Telephone:</label>
+                        <input type="tel" id="telephone" name="telephone" placeholder="Telephone">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Feedback:</legend>
+
+            <label for="subject">Message subject:</label>
+            <input type="text" id="subject" name="subject" placeholder="Message subject">
+            <br><br>
+
+            <textarea name="message" id="message" rows="15" cols="50"></textarea>
+            <br><br>
+
+            <label for="attachment">Attach a file:</label>
+            <input type="file" id="attachment" name="attachment">
+            <br><br>
+
+            <hr>
+
+            <input type="submit" value="Send">
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
